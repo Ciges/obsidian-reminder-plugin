@@ -75,7 +75,7 @@
     ],
     "Diario/2026/11/2026-11-18.md": [
       {
-        "title": "Llama a [[Cafetería O Avro]] para comentar que te has dejado el paraguas azul y vas el martes a buscarlo #task [[Recupera tu paragüas]] [context:: ☎️, 🧑‍🤝‍🧑]  [priority:: highestest]",
+        "title": "Llama a [[Cafetería O Avro]] para comentar que te has dejado el paraguas azul y vas el martes a buscarlo #task [[Recupera tu paragüas]] [context:: ☎️, 🧑‍🤝‍🧑]  [priority:: normal]",
         "time": "2026-12-02",
         "rowNumber": 93,
         "muted": false
@@ -97,14 +97,6 @@
         "muted": false
       }
     ],
-    "Obsidian/Calendario/Tus padres/2026-11-26 Tus padres se van a Chantada.md": [
-      {
-        "title": "👴 Tus padres se van a Chantada",
-        "time": "2026-11-29",
-        "rowNumber": 27,
-        "muted": false
-      }
-    ],
     "Obsidian/Calendario/Vida social/2026-12-31 Cena de Nochevieja en casa de Pili y Luis.md": [
       {
         "title": "🥩 Cena en casa de Pili y Luis",
@@ -121,33 +113,11 @@
         "muted": true
       }
     ],
-    "Obsidian/Calendario/Eventos críticos/2026-11-26 Renovación del pasaporte.md": [
-      {
-        "title": "👮 Renovación de tu pasaporte",
-        "time": "2026-11-26 17:00",
-        "rowNumber": 24,
-        "muted": false
-      },
-      {
-        "title": "💃 Renovación del paspaporte de [[Urji]]",
-        "time": "2026-11-26 17:12",
-        "rowNumber": 25,
-        "muted": false
-      }
-    ],
     "Obsidian/Calendario/Desarrollo profesional/2026-12-03 Renovación como demandante de empleo.md": [
       {
         "title": "🏛️ Renovación como demandante de empleo",
         "time": "2026-12-03",
         "rowNumber": 35,
-        "muted": false
-      }
-    ],
-    "Obsidian/Calendario/Eventos críticos/2026-11-27 Cena de Navidad 2026 de PSA.md": [
-      {
-        "title": "🍕 Cena de PSA",
-        "time": "2026-11-28 20:00",
-        "rowNumber": 79,
         "muted": false
       }
     ],
