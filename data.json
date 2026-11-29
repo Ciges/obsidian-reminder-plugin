@@ -6,7 +6,7 @@
         "title": "<mark class=\"hltr-al-loro\">🏛️ ELECCIONES</mark>",
         "time": "2026-11-29",
         "rowNumber": 18,
-        "muted": false
+        "muted": true
       }
     ],
     "Obsidian/Calendario/Vida social/2026-12-12 Quedada Studio 19.md": [
@@ -110,6 +110,14 @@
         "title": "🏛️ Cita de orientación laboral",
         "time": "2027-01-18 10:00",
         "rowNumber": 48,
+        "muted": false
+      }
+    ],
+    "Obsidian/Calendario/Familia de Pili/2026-12-07 Cumpleaños de Nico (por confirmar).md": [
+      {
+        "title": "🎂 Cumpleaños de Nico (por confirmar)",
+        "time": "2026-12-07 17:00",
+        "rowNumber": 33,
         "muted": false
       }
     ]
