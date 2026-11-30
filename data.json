@@ -1,14 +1,6 @@
 {
   "scanned": true,
   "reminders": {
-    "Obsidian/Calendario/Eventos críticos/2026-11-29 ELECCIONES.md": [
-      {
-        "title": "<mark class=\"hltr-al-loro\">🏛️ ELECCIONES</mark>",
-        "time": "2026-11-29",
-        "rowNumber": 18,
-        "muted": true
-      }
-    ],
     "Obsidian/Calendario/Vida social/2026-12-12 Quedada Studio 19.md": [
       {
         "title": "🍺 Quedada Studio 19",
@@ -67,7 +59,7 @@
     ],
     "Diario/2026/11/2026-11-18.md": [
       {
-        "title": "Llama a [[Cafetería O Avro]] para comentar que te has dejado el paraguas azul y vas el martes a buscarlo #task [[Recupera tu paragüas]] [context:: ☎️, 🧑‍🤝‍🧑]  [priority:: normal]",
+        "title": "Llama a [[Cafetería O Avro]] para comentar que te has dejado el paraguas azul y vas el martes a buscarlo #task [[Recupera tu paragüas]] [context:: ☎️, 🧑‍🤝‍🧑]  [priority:: medium]",
         "time": "2026-12-02",
         "rowNumber": 93,
         "muted": false
