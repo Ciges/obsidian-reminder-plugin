@@ -57,14 +57,6 @@
         "muted": false
       }
     ],
-    "Diario/2026/11/2026-11-18.md": [
-      {
-        "title": "Llama a [[Cafetería O Avro]] para comentar que te has dejado el paraguas azul y vas el martes a buscarlo #task [[Recupera tu paragüas]] [context:: ☎️, 🧑‍🤝‍🧑]  [priority:: medium]",
-        "time": "2026-12-02",
-        "rowNumber": 93,
-        "muted": false
-      }
-    ],
     "Obsidian/Calendario/Noan/2027-02-05 Viaje a Egipto.md": [
       {
         "title": "✈️ Viaje a Egipto (confirmar)",
@@ -110,6 +102,22 @@
         "title": "🎂 Cumpleaños de Nico (por confirmar)",
         "time": "2026-12-07 17:00",
         "rowNumber": 33,
+        "muted": false
+      }
+    ],
+    "Obsidian/Calendario/Noan/2026-12-14 Nolwenn se va unos días.md": [
+      {
+        "title": "👧 Nolwenn se va unos días",
+        "time": "2026-12-14",
+        "rowNumber": 10,
+        "muted": false
+      }
+    ],
+    "Obsidian/Calendario/Vida social/2026-12-13 Despedida de Flor con Studio 19.md": [
+      {
+        "title": "🥩 Despedida de Flor con Studio 19",
+        "time": "2026-12-13 12:00",
+        "rowNumber": 59,
         "muted": false
       }
     ]
