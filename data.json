@@ -125,7 +125,31 @@
       {
         "title": "Cita con Berta en MasterD",
         "time": "2026-12-09 11:30",
-        "rowNumber": 39,
+        "rowNumber": 48,
+        "muted": false
+      }
+    ],
+    "Obsidian/Calendario/Vida social/2026-12-04 Cena con Carlos Coach y cía.md": [
+      {
+        "title": "🍕 Cena con Carlos Coach y cía",
+        "time": "2026-12-04 22:00",
+        "rowNumber": 29,
+        "muted": false
+      }
+    ],
+    "Diario/2026/12/2026-12-06.md": [
+      {
+        "title": "🎂 Cumpleaños de [[Nico]]",
+        "time": "2026-12-06",
+        "rowNumber": 66,
+        "muted": false
+      }
+    ],
+    "Obsidian/Calendario/Tus padres/2026-12-06 Comes con tus padres.md": [
+      {
+        "title": "👴 Comes con tus padres",
+        "time": "2026-12-06 14:00",
+        "rowNumber": 27,
         "muted": false
       }
     ]
