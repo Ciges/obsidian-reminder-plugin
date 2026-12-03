@@ -81,27 +81,11 @@
         "muted": false
       }
     ],
-    "Obsidian/Calendario/Desarrollo profesional/2026-12-03 Renovación como demandante de empleo.md": [
-      {
-        "title": "🏛️ Renovación como demandante de empleo",
-        "time": "2026-12-03",
-        "rowNumber": 35,
-        "muted": false
-      }
-    ],
     "Obsidian/Calendario/Desarrollo profesional/2027-01-18 Cita de orientación laboral.md": [
       {
         "title": "🏛️ Cita de orientación laboral",
         "time": "2027-01-18 10:00",
         "rowNumber": 48,
-        "muted": false
-      }
-    ],
-    "Obsidian/Calendario/Familia de Pili/2026-12-07 Cumpleaños de Nico (por confirmar).md": [
-      {
-        "title": "🎂 Cumpleaños de Nico (por confirmar)",
-        "time": "2026-12-07 17:00",
-        "rowNumber": 33,
         "muted": false
       }
     ],
@@ -118,6 +102,30 @@
         "title": "🥩 Despedida de Flor con Studio 19",
         "time": "2026-12-13 12:00",
         "rowNumber": 59,
+        "muted": false
+      }
+    ],
+    "Obsidian/Calendario/Desarrollo profesional/2027-03-04 Renovación como demandante de empleo.md": [
+      {
+        "title": "🏛️ Renovación como demandante de empleo",
+        "time": "2027-03-04",
+        "rowNumber": 27,
+        "muted": false
+      }
+    ],
+    "Obsidian/Calendario/Familia de Pili/2026-12-07 Cumpleaños de Nico.md": [
+      {
+        "title": "🎂 Chocolatada en casa de Nico por su cumpleaños",
+        "time": "2026-12-07 17:30",
+        "rowNumber": 32,
+        "muted": false
+      }
+    ],
+    "Obsidian/Calendario/Desarrollo profesional/2026-12-09 Cita con Berta en MasterD.md": [
+      {
+        "title": "Cita con Berta en MasterD",
+        "time": "2026-12-09 11:30",
+        "rowNumber": 39,
         "muted": false
       }
     ]
