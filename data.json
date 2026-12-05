@@ -52,8 +52,8 @@
     "Obsidian/Calendario/Vida social/2026-12-05 Cena Veteranos del Vietnam.md": [
       {
         "title": "🍕 Cena Veteranos del Vietnam (confirmar 21 o 5)",
-        "time": "2026-12-05 20:00",
-        "rowNumber": 27,
+        "time": "2026-12-05 22:00",
+        "rowNumber": 26,
         "muted": false
       }
     ],
@@ -129,14 +129,6 @@
         "muted": false
       }
     ],
-    "Obsidian/Calendario/Vida social/2026-12-04 Cena con Carlos Coach y cía.md": [
-      {
-        "title": "🍕 Cena con Carlos Coach y cía",
-        "time": "2026-12-04 22:00",
-        "rowNumber": 29,
-        "muted": false
-      }
-    ],
     "Diario/2026/12/2026-12-06.md": [
       {
         "title": "🎂 Cumpleaños de [[Nico]]",
@@ -148,8 +140,24 @@
     "Obsidian/Calendario/Tus padres/2026-12-06 Comes con tus padres.md": [
       {
         "title": "👴 Comes con tus padres",
-        "time": "2026-12-06 14:00",
-        "rowNumber": 27,
+        "time": "2026-12-06 15:10",
+        "rowNumber": 35,
+        "muted": false
+      }
+    ],
+    "Obsidian/Calendario/Entrenamientos/2026-12-06 Entreno de monte.md": [
+      {
+        "title": "👟 Entreno de monte",
+        "time": "2026-12-06 11:00",
+        "rowNumber": 36,
+        "muted": false
+      }
+    ],
+    "Diario/2026/09/2026-09-30.md": [
+      {
+        "title": "Dale la mitad de la beca cobrada a [[Nolwenn]] #task [[Apoyo a Nolwenn]] [context:: 💸, 🙎‍♀️ No]  [priority:: normal]",
+        "time": "2026-12-07",
+        "rowNumber": 50,
         "muted": false
       }
     ]
