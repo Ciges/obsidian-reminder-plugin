@@ -49,14 +49,6 @@
         "muted": false
       }
     ],
-    "Obsidian/Calendario/Vida social/2026-12-05 Cena Veteranos del Vietnam.md": [
-      {
-        "title": "🍕 Cena Veteranos del Vietnam (confirmar 21 o 5)",
-        "time": "2026-12-05 22:00",
-        "rowNumber": 30,
-        "muted": true
-      }
-    ],
     "Obsidian/Calendario/Noan/2027-02-05 Viaje a Egipto.md": [
       {
         "title": "✈️ Viaje a Egipto (confirmar)",
@@ -118,7 +110,7 @@
         "title": "🎂 Chocolatada en casa de Nico por su cumpleaños",
         "time": "2026-12-07 17:30",
         "rowNumber": 43,
-        "muted": false
+        "muted": true
       }
     ],
     "Obsidian/Calendario/Desarrollo profesional/2026-12-09 Cita con Berta en MasterD.md": [
@@ -127,14 +119,6 @@
         "time": "2026-12-09 11:30",
         "rowNumber": 48,
         "muted": false
-      }
-    ],
-    "Diario/2026/09/2026-09-30.md": [
-      {
-        "title": "Dale la mitad de la beca cobrada a [[Nolwenn]] #task [[Apoyo a Nolwenn]] [context:: 💸, 🙎‍♀️ No]  [priority:: high]",
-        "time": "2026-12-07",
-        "rowNumber": 50,
-        "muted": true
       }
     ],
     "Obsidian/Calendario/Deportes/2026-12-08 Entreno de running (confirma hora).md": [
