@@ -53,8 +53,8 @@
       {
         "title": "🍕 Cena Veteranos del Vietnam (confirmar 21 o 5)",
         "time": "2026-12-05 22:00",
-        "rowNumber": 26,
-        "muted": false
+        "rowNumber": 30,
+        "muted": true
       }
     ],
     "Obsidian/Calendario/Noan/2027-02-05 Viaje a Egipto.md": [
@@ -117,7 +117,7 @@
       {
         "title": "🎂 Chocolatada en casa de Nico por su cumpleaños",
         "time": "2026-12-07 17:30",
-        "rowNumber": 32,
+        "rowNumber": 43,
         "muted": false
       }
     ],
@@ -129,35 +129,19 @@
         "muted": false
       }
     ],
-    "Diario/2026/12/2026-12-06.md": [
-      {
-        "title": "🎂 Cumpleaños de [[Nico]]",
-        "time": "2026-12-06",
-        "rowNumber": 66,
-        "muted": false
-      }
-    ],
-    "Obsidian/Calendario/Tus padres/2026-12-06 Comes con tus padres.md": [
-      {
-        "title": "👴 Comes con tus padres",
-        "time": "2026-12-06 15:10",
-        "rowNumber": 35,
-        "muted": false
-      }
-    ],
-    "Obsidian/Calendario/Entrenamientos/2026-12-06 Entreno de monte.md": [
-      {
-        "title": "👟 Entreno de monte",
-        "time": "2026-12-06 11:00",
-        "rowNumber": 36,
-        "muted": false
-      }
-    ],
     "Diario/2026/09/2026-09-30.md": [
       {
-        "title": "Dale la mitad de la beca cobrada a [[Nolwenn]] #task [[Apoyo a Nolwenn]] [context:: 💸, 🙎‍♀️ No]  [priority:: normal]",
+        "title": "Dale la mitad de la beca cobrada a [[Nolwenn]] #task [[Apoyo a Nolwenn]] [context:: 💸, 🙎‍♀️ No]  [priority:: high]",
         "time": "2026-12-07",
         "rowNumber": 50,
+        "muted": true
+      }
+    ],
+    "Obsidian/Calendario/Deportes/2026-12-08 Entreno de running (confirma hora).md": [
+      {
+        "title": "Entreno de running",
+        "time": "2026-12-08 09:00",
+        "rowNumber": 36,
         "muted": false
       }
     ]
