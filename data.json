@@ -5,8 +5,8 @@
       {
         "title": "🍺 Quedada Studio 19",
         "time": "2026-12-12 19:00",
-        "rowNumber": 32,
-        "muted": false
+        "rowNumber": 34,
+        "muted": true
       }
     ],
     "Obsidian/Calendario/Citas médicas/2027-04-02 Cita con Irene Ramos.md": [
@@ -81,20 +81,12 @@
         "muted": false
       }
     ],
-    "Obsidian/Calendario/Noan/2026-12-14 Nolwenn se va unos días.md": [
-      {
-        "title": "👧 Nolwenn se va unos días",
-        "time": "2026-12-14",
-        "rowNumber": 10,
-        "muted": false
-      }
-    ],
     "Obsidian/Calendario/Vida social/2026-12-13 Despedida de Flor con Studio 19.md": [
       {
         "title": "🥩 Despedida de Flor con Studio 19",
         "time": "2026-12-13 12:00",
         "rowNumber": 59,
-        "muted": false
+        "muted": true
       }
     ],
     "Obsidian/Calendario/Desarrollo profesional/2027-03-04 Renovación como demandante de empleo.md": [
@@ -105,19 +97,35 @@
         "muted": false
       }
     ],
-    "Obsidian/Calendario/Desarrollo profesional/2026-12-11 Asesoria gratuita TAI con Alicia de The Globe.md": [
-      {
-        "title": "Asesoria gratuita TAI con Alicia de The Globe",
-        "time": "2026-12-11 11:30",
-        "rowNumber": 41,
-        "muted": false
-      }
-    ],
     "Obsidian/Calendario/Noan/2027-01-26 14 Cumpleaños de Noan.md": [
       {
         "title": "👱‍♀️ 14 Cumpleaños de Noan",
         "time": "2027-01-26",
         "rowNumber": 44,
+        "muted": false
+      }
+    ],
+    "Obsidian/Calendario/Vida social/2026-12-11 Quedas con los cubanos.md": [
+      {
+        "title": "Quedas con los cubanos",
+        "time": "2026-12-11 14:30",
+        "rowNumber": 43,
+        "muted": true
+      }
+    ],
+    "Obsidian/Calendario/Noan/2026-12-13 Nolwenn se va unos días.md": [
+      {
+        "title": "👧 Nolwenn se va unos días",
+        "time": "2026-12-13",
+        "rowNumber": 33,
+        "muted": true
+      }
+    ],
+    "Obsidian/Calendario/Carreras/2026-12-31 San Silvestre de Vigo.md": [
+      {
+        "title": "🏃 San Silvestre de Vigo",
+        "time": "2026-12-31 12:00",
+        "rowNumber": 47,
         "muted": false
       }
     ]
