@@ -1,28 +1,20 @@
 {
   "scanned": true,
   "reminders": {
-    "Obsidian/Calendario/Vida social/2026-12-31 Cena de Nochevieja en casa de Pili y Luis.md": [
-      {
-        "title": "🥩 Cena en casa de Pili y Luis",
-        "time": "2026-12-31 20:00",
-        "rowNumber": 43,
-        "muted": false
-      }
-    ],
-    "Obsidian/Calendario/Vida social/2026-12-13 Despedida de Flor con Studio 19.md": [
-      {
-        "title": "🥩 Despedida de Flor con Studio 19",
-        "time": "2026-12-13 12:00",
-        "rowNumber": 59,
-        "muted": true
-      }
-    ],
     "Obsidian/Calendario/Vida social/2026-12-12 Quedada Studio 19.md": [
       {
         "title": "🍺 Quedada Studio 19",
         "time": "2026-12-12 19:00",
         "rowNumber": 34,
         "muted": true
+      }
+    ],
+    "Obsidian/Calendario/Citas médicas/2027-04-02 Cita con Irene Ramos.md": [
+      {
+        "title": "👩‍⚕️ Cita médica con Irene Ramos",
+        "time": "2027-04-02 09:15",
+        "rowNumber": 29,
+        "muted": false
       }
     ],
     "Obsidian/Calendario/Noan/2027-06-22 Evaluación de Noan.md": [
@@ -49,12 +41,36 @@
         "muted": false
       }
     ],
-    "Obsidian/Calendario/Noan/2027-01-26 14 Cumpleaños de Noan.md": [
+    "Cuestiones de pasta/Triodos Bank/Depósito a plazo fijo de 12 meses.md": [
       {
-        "title": "👱‍♀️ 14 Cumpleaños de Noan",
-        "time": "2027-01-26",
-        "rowNumber": 44,
+        "title": "El depósito en [[Triodos Bank]] te genera intereses",
+        "time": "2027-11-20",
+        "rowNumber": 37,
         "muted": false
+      }
+    ],
+    "Obsidian/Calendario/Vida social/2026-12-31 Cena de Nochevieja en casa de Pili y Luis.md": [
+      {
+        "title": "🥩 Cena en casa de Pili y Luis",
+        "time": "2026-12-31 20:00",
+        "rowNumber": 43,
+        "muted": false
+      }
+    ],
+    "Obsidian/Calendario/Desarrollo profesional/2027-01-18 Cita de orientación laboral.md": [
+      {
+        "title": "🏛️ Cita de orientación laboral",
+        "time": "2027-01-18 10:00",
+        "rowNumber": 48,
+        "muted": false
+      }
+    ],
+    "Obsidian/Calendario/Vida social/2026-12-13 Despedida de Flor con Studio 19.md": [
+      {
+        "title": "🥩 Despedida de Flor con Studio 19",
+        "time": "2026-12-13 12:00",
+        "rowNumber": 59,
+        "muted": true
       }
     ],
     "Obsidian/Calendario/Desarrollo profesional/2027-03-04 Renovación como demandante de empleo.md": [
@@ -65,11 +81,19 @@
         "muted": false
       }
     ],
-    "Obsidian/Calendario/Desarrollo profesional/2027-01-18 Cita de orientación laboral.md": [
+    "Obsidian/Calendario/Noan/2027-01-26 14 Cumpleaños de Noan.md": [
       {
-        "title": "🏛️ Cita de orientación laboral",
-        "time": "2027-01-18 10:00",
-        "rowNumber": 48,
+        "title": "👱‍♀️ 14 Cumpleaños de Noan",
+        "time": "2027-01-26",
+        "rowNumber": 44,
+        "muted": false
+      }
+    ],
+    "Obsidian/Calendario/Carreras/2026-12-31 San Silvestre de Vigo.md": [
+      {
+        "title": "🏃 San Silvestre de Vigo",
+        "time": "2026-12-31 12:00",
+        "rowNumber": 47,
         "muted": false
       }
     ],
@@ -86,39 +110,7 @@
         "title": "🎓 Cubres la instancia para las oposiciones",
         "time": "2026-12-21 15:30",
         "rowNumber": 44,
-        "muted": false
-      }
-    ],
-    "Obsidian/Calendario/Citas médicas/2027-04-02 Cita con Irene Ramos.md": [
-      {
-        "title": "👩‍⚕️ Cita médica con Irene Ramos",
-        "time": "2027-04-02 09:15",
-        "rowNumber": 29,
-        "muted": false
-      }
-    ],
-    "Obsidian/Calendario/Carreras/2026-12-31 San Silvestre de Vigo.md": [
-      {
-        "title": "🏃 San Silvestre de Vigo",
-        "time": "2026-12-31 12:00",
-        "rowNumber": 47,
-        "muted": false
-      }
-    ],
-    "Cuestiones de pasta/Triodos Bank/Depósito a plazo fijo de 12 meses.md": [
-      {
-        "title": "El depósito en [[Triodos Bank]] te genera intereses",
-        "time": "2027-11-20",
-        "rowNumber": 37,
-        "muted": false
-      }
-    ],
-    "Obsidian/Calendario/Un Jose Furioso/2026-12-21 Peluqueria.md": [
-      {
-        "title": "Peluqueria",
-        "time": "2026-12-21 13:40",
-        "rowNumber": 43,
-        "muted": false
+        "muted": true
       }
     ]
   },
