@@ -93,7 +93,7 @@
       {
         "title": "🏃 San Silvestre de Vigo",
         "time": "2026-12-31 12:00",
-        "rowNumber": 47,
+        "rowNumber": 52,
         "muted": false
       }
     ],
@@ -126,6 +126,38 @@
         "title": "💰 Lotería de Navidad",
         "time": "2027-12-22",
         "rowNumber": 33,
+        "muted": false
+      }
+    ],
+    "Obsidian/Calendario/Un Jose Furioso/2027-01-11 Limpieza de cutis.md": [
+      {
+        "title": "💅 Limpieza de cutis",
+        "time": "2027-01-11 09:30",
+        "rowNumber": 46,
+        "muted": false
+      }
+    ],
+    "Obsidian/Calendario/Un Jose Furioso/2027-01-14 Depilación con cera.md": [
+      {
+        "title": "💅 Depilación con cera",
+        "time": "2027-01-14 09:00",
+        "rowNumber": 47,
+        "muted": false
+      }
+    ],
+    "Obsidian/Calendario/Vida social/2026-12-26 Tardeo bachatero.md": [
+      {
+        "title": "💃 Tardeo bachatero",
+        "time": "2026-12-26 18:00",
+        "rowNumber": 44,
+        "muted": false
+      }
+    ],
+    "Obsidian/Calendario/Vida social/2026-12-27 Fiesta de Navidad Be Magic Studio.md": [
+      {
+        "title": "💃 Fiesta de Navidad Be Magic Studio",
+        "time": "2026-12-27 18:30",
+        "rowNumber": 59,
         "muted": false
       }
     ]
