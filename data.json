@@ -168,6 +168,14 @@
         "rowNumber": 60,
         "muted": false
       }
+    ],
+    "Formaciones/Crea agentes IA que te conocen (notas).md": [
+      {
+        "title": "Si no te sirve cancela el pago #task [[Crea agentes IA que te conocen]] [context:: 💸]  [priority:: medium]  [[Conviértete en alguien fuerte]]",
+        "time": "2027-01-03",
+        "rowNumber": 47,
+        "muted": false
+      }
     ]
   },
   "debug": false,
