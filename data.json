@@ -49,14 +49,6 @@
         "muted": false
       }
     ],
-    "Obsidian/Calendario/Vida social/2026-12-31 Cena de Nochevieja en casa de Pili y Luis.md": [
-      {
-        "title": "🥩 Cena en casa de Pili y Luis",
-        "time": "2026-12-31 20:00",
-        "rowNumber": 43,
-        "muted": false
-      }
-    ],
     "Obsidian/Calendario/Desarrollo profesional/2027-01-18 Cita de orientación laboral.md": [
       {
         "title": "🏛️ Cita de orientación laboral",
@@ -157,7 +149,23 @@
       {
         "title": "🎂 Cumpleaños de [[Tu madre|mamá]]",
         "time": "2026-12-29 14:00",
-        "rowNumber": 43,
+        "rowNumber": 63,
+        "muted": false
+      }
+    ],
+    "Obsidian/Calendario/Tus padres/2026-12-31 Cena de Nochevieja en casa de Pili y Luis.md": [
+      {
+        "title": "🥩 Cena en casa de Pili y Luis",
+        "time": "2026-12-31 20:00",
+        "rowNumber": 42,
+        "muted": false
+      }
+    ],
+    "Obsidian/Calendario/Vida social/2027-01-07 Baile en la Residencia Doral.md": [
+      {
+        "title": "🙋 Baile en la Residencia Doral",
+        "time": "2027-01-07 17:30",
+        "rowNumber": 60,
         "muted": false
       }
     ]
