@@ -169,11 +169,23 @@
         "muted": false
       }
     ],
-    "Formaciones/Crea agentes IA que te conocen (notas).md": [
+    "Notas/Familia/Nolwenn (notas)/Donación a Nolwenn (notas).md": [
       {
-        "title": "Si no te sirve cancela el pago #task [[Crea agentes IA que te conocen]] [context:: 💸]  [priority:: medium]  [[Conviértete en alguien fuerte]]",
-        "time": "2027-01-03",
-        "rowNumber": 47,
+        "title": "**Cubrid el modelo** en la Oficina Virtual Tributaria de [atriga.gal](https://www.atriga.gal/). Sin certificado se puede ==rellenar e imprimir== #task [[Donación a Nolwenn]] [context:: 🙎‍♀️ No, 💻, 💸]  [priority:: normal]",
+        "time": "2027-01-08",
+        "rowNumber": 156,
+        "muted": false
+      },
+      {
+        "title": "**Pagad antes de presentar**, en línea (hasta 5000 € se puede hacer con tarjeta) o en un banco colaborador. #task [[Donación a Nolwenn]] [context:: 🙎‍♀️ No, 💸, 🚶, 🏠]  [priority:: normal]",
+        "time": "2027-01-08",
+        "rowNumber": 157,
+        "muted": false
+      },
+      {
+        "title": "Pedir [cita previa en Atriga](https://citaprevia.atriga.gal/) y **presentadlo** en la delegación de la Atriga (oficina de la Xunta, cita de 9 a 2), y guardad el justificante. #task [[Donación a Nolwenn]] [context:: 🙎‍♀️ No, 🚶, 🚗, 💸, ☎️]  [priority:: normal]",
+        "time": "2027-01-08",
+        "rowNumber": 158,
         "muted": false
       }
     ]
