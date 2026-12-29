@@ -161,20 +161,6 @@
         "muted": false
       }
     ],
-    "Notas/Familia/Nolwenn (notas)/Donación a Nolwenn (notas).md": [
-      {
-        "title": "**Cubrid el modelo** en la Oficina Virtual Tributaria de [atriga.gal](https://www.atriga.gal/). Sin certificado se puede rellenar e imprimir o ==coges de un estanco== #task [[Donación a Nolwenn]] [context:: 🙎‍♀️ No, 💻, 💸]  [priority:: normal]",
-        "time": "2027-01-08",
-        "rowNumber": 159,
-        "muted": false
-      },
-      {
-        "title": "Pedir [cita previa en Atriga](https://citaprevia.atriga.gal/) y **presentadlo** en la delegación de la Atriga (oficina de la Xunta, cita de 9 a 2), y guardad el justificante. #task [[Donación a Nolwenn]] [context:: 🙎‍♀️ No, 🚶, 🚗, 💸, ☎️]  [priority:: normal]",
-        "time": "2027-01-08",
-        "rowNumber": 161,
-        "muted": false
-      }
-    ],
     "Obsidian/Calendario/Partidos/2027-01-17 Celta - Valencia.md": [
       {
         "title": "Celta - Valencia",
@@ -196,6 +182,20 @@
         "title": "🎓 Iniciación a la oposición",
         "time": "2027-01-19 16:00",
         "rowNumber": 69,
+        "muted": false
+      }
+    ],
+    "Familia/Nolwenn (notas)/Donación a Nolwenn (notas).md": [
+      {
+        "title": "**Cubrid el modelo** en la Oficina Virtual Tributaria de [atriga.gal](https://www.atriga.gal/). Sin certificado se puede rellenar e imprimir o ==coges de un estanco== #task [[Donación a Nolwenn]] [context:: 🙎‍♀️ No, 💻, 💸]  [priority:: normal]",
+        "time": "2027-01-08",
+        "rowNumber": 159,
+        "muted": false
+      },
+      {
+        "title": "Pedir [cita previa en Atriga](https://citaprevia.atriga.gal/) y **presentadlo** en la delegación de la Atriga (oficina de la Xunta, cita de 9 a 2), y guardad el justificante. #task [[Donación a Nolwenn]] [context:: 🙎‍♀️ No, 🚶, 🚗, 💸, ☎️]  [priority:: normal]",
+        "time": "2027-01-08",
+        "rowNumber": 161,
         "muted": false
       }
     ]
