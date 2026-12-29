@@ -85,7 +85,7 @@
       {
         "title": "🏃 San Silvestre de Vigo",
         "time": "2026-12-31 12:00",
-        "rowNumber": 52,
+        "rowNumber": 59,
         "muted": false
       }
     ],
@@ -95,14 +95,6 @@
         "time": "2027-01-07 11:00",
         "rowNumber": 49,
         "muted": false
-      }
-    ],
-    "Obsidian/Calendario/Desarrollo profesional/2027-01-19 Iniciación a la oposición.md": [
-      {
-        "title": "🎓 Iniciación a la oposición",
-        "time": "2026-12-15 16:00",
-        "rowNumber": 53,
-        "muted": true
       }
     ],
     "Obsidian/Calendario/Carreras/2026-12-27 Multisport HQR Carrera de obstáculos.md": [
@@ -150,7 +142,7 @@
         "title": "🎂 Cumpleaños de [[Tu madre|mamá]]",
         "time": "2026-12-29 14:30",
         "rowNumber": 58,
-        "muted": false
+        "muted": true
       }
     ],
     "Obsidian/Calendario/Tus padres/2026-12-31 Cena de Nochevieja en casa de Pili y Luis.md": [
@@ -171,21 +163,39 @@
     ],
     "Notas/Familia/Nolwenn (notas)/Donación a Nolwenn (notas).md": [
       {
-        "title": "**Cubrid el modelo** en la Oficina Virtual Tributaria de [atriga.gal](https://www.atriga.gal/). Sin certificado se puede ==rellenar e imprimir== #task [[Donación a Nolwenn]] [context:: 🙎‍♀️ No, 💻, 💸]  [priority:: normal]",
+        "title": "**Cubrid el modelo** en la Oficina Virtual Tributaria de [atriga.gal](https://www.atriga.gal/). Sin certificado se puede rellenar e imprimir o ==coges de un estanco== #task [[Donación a Nolwenn]] [context:: 🙎‍♀️ No, 💻, 💸]  [priority:: normal]",
         "time": "2027-01-08",
-        "rowNumber": 156,
-        "muted": false
-      },
-      {
-        "title": "**Pagad antes de presentar**, en línea (hasta 5000 € se puede hacer con tarjeta) o en un banco colaborador. #task [[Donación a Nolwenn]] [context:: 🙎‍♀️ No, 💸, 🚶, 🏠]  [priority:: normal]",
-        "time": "2027-01-08",
-        "rowNumber": 157,
+        "rowNumber": 159,
         "muted": false
       },
       {
         "title": "Pedir [cita previa en Atriga](https://citaprevia.atriga.gal/) y **presentadlo** en la delegación de la Atriga (oficina de la Xunta, cita de 9 a 2), y guardad el justificante. #task [[Donación a Nolwenn]] [context:: 🙎‍♀️ No, 🚶, 🚗, 💸, ☎️]  [priority:: normal]",
         "time": "2027-01-08",
-        "rowNumber": 158,
+        "rowNumber": 161,
+        "muted": false
+      }
+    ],
+    "Obsidian/Calendario/Partidos/2027-01-17 Celta - Valencia.md": [
+      {
+        "title": "Celta - Valencia",
+        "time": "2027-01-17 21:00",
+        "rowNumber": 51,
+        "muted": false
+      }
+    ],
+    "Obsidian/Calendario/Urji/2027-01-01 Llevas a Urji y sus amigos a Premier.md": [
+      {
+        "title": "💃 Llevas a Urji y sus amigos a Premier",
+        "time": "2027-01-01 00:30",
+        "rowNumber": 55,
+        "muted": false
+      }
+    ],
+    "Obsidian/Calendario/Desarrollo profesional/2027-01-19 Iniciación a la oposición.md": [
+      {
+        "title": "🎓 Iniciación a la oposición",
+        "time": "2027-01-19 16:00",
+        "rowNumber": 69,
         "muted": false
       }
     ]
