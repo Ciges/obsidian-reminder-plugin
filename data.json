@@ -149,7 +149,7 @@
       {
         "title": "🥩 Cena en casa de Pili y Luis",
         "time": "2026-12-31 20:00",
-        "rowNumber": 42,
+        "rowNumber": 53,
         "muted": false
       }
     ],
@@ -185,7 +185,7 @@
         "muted": false
       }
     ],
-    "Familia/Nolwenn (notas)/Donación a Nolwenn (notas).md": [
+    "Notas/Familia/Nolwenn (notas)/Donación a Nolwenn (notas).md": [
       {
         "title": "**Cubrid el modelo** en la Oficina Virtual Tributaria de [atriga.gal](https://www.atriga.gal/). Sin certificado se puede rellenar e imprimir o ==coges de un estanco== #task [[Donación a Nolwenn]] [context:: 🙎‍♀️ No, 💻, 💸]  [priority:: normal]",
         "time": "2027-01-08",
@@ -199,17 +199,11 @@
         "muted": false
       }
     ],
-    "Notas/Familia/Nolwenn (notas)/Donación a Nolwenn (notas).md": [
+    "Familia/Nolwenn/Donación a Nolwenn (notas).md": [
       {
         "title": "**Cubrid el modelo** en la Oficina Virtual Tributaria de [atriga.gal](https://www.atriga.gal/). Sin certificado se puede rellenar e imprimir o ==coges de un estanco== #task [[Donación a Nolwenn]] [context:: 🙎‍♀️ No, 💻, 💸]  [priority:: normal]",
         "time": "2027-01-08",
         "rowNumber": 159,
-        "muted": false
-      },
-      {
-        "title": "Pedir [cita previa en Atriga](https://citaprevia.atriga.gal/) y **presentadlo** en la delegación de la Atriga (oficina de la Xunta, cita de 9 a 2), y guardad el justificante. #task [[Donación a Nolwenn]] [context:: 🙎‍♀️ No, 🚶, 🚗, 💸, ☎️]  [priority:: normal]",
-        "time": "2027-01-08",
-        "rowNumber": 161,
         "muted": false
       }
     ]
