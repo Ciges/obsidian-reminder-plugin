@@ -86,7 +86,7 @@
         "title": "🏃 San Silvestre de Vigo",
         "time": "2026-12-31 12:00",
         "rowNumber": 59,
-        "muted": false
+        "muted": true
       }
     ],
     "Obsidian/Calendario/Desarrollo profesional/2027-01-07 Cita con Arancha.md": [
@@ -150,7 +150,7 @@
         "title": "🥩 Cena en casa de Pili y Luis",
         "time": "2026-12-31 20:00",
         "rowNumber": 53,
-        "muted": false
+        "muted": true
       }
     ],
     "Obsidian/Calendario/Vida social/2027-01-07 Baile en la Residencia Doral.md": [
@@ -166,14 +166,6 @@
         "title": "Celta - Valencia",
         "time": "2027-01-17 21:00",
         "rowNumber": 51,
-        "muted": false
-      }
-    ],
-    "Obsidian/Calendario/Urji/2027-01-01 Llevas a Urji y sus amigos a Premier.md": [
-      {
-        "title": "💃 Llevas a Urji y sus amigos a Premier",
-        "time": "2027-01-01 00:30",
-        "rowNumber": 55,
         "muted": false
       }
     ],
